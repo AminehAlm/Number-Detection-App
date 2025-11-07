@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+
+# IDE settings
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+
+# Logs and cache
+*.log
+.cache/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Testing
+.coverage
+.pytest_cache/
+
+# Jupyter / IPython
+.ipynb_checkpoints/

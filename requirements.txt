@@ -1,0 +1,6 @@
+# requirements.txt
+
+# This project uses only Python's standard library.
+# Tested and developed with Python 3.10+
+
+# No external dependencies required.
